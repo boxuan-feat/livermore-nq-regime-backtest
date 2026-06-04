@@ -5,6 +5,7 @@ description = "Livermore-style Nasdaq 100 futures regime strategy research noteb
 readme = "README.md"
 requires-python = ">=3.11,<3.13"
 dependencies = [
+    "matplotlib>=3.10.9",
     "numpy>=1.26.4",
     "pandas>=2.2.2",
     "pytest>=8.2.0",

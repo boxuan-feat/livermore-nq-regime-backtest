@@ -536,6 +536,7 @@ name = "livermore-nq-regime-backtest"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
+    { name = "matplotlib" },
     { name = "numpy" },
     { name = "pandas" },
     { name = "pytest" },
@@ -553,6 +554,7 @@ notebook = [
 [package.metadata]
 requires-dist = [
     { name = "ipykernel", marker = "extra == 'notebook'", specifier = ">=6.29.5" },
+    { name = "matplotlib", specifier = ">=3.10.9" },
     { name = "matplotlib", marker = "extra == 'notebook'", specifier = ">=3.9.0" },
     { name = "nbconvert", marker = "extra == 'notebook'", specifier = ">=7.16.4" },
     { name = "nbformat", marker = "extra == 'notebook'", specifier = ">=5.10.4" },
